@@ -1,41 +1,58 @@
 # Robot Builders Night Virtual for December 15th, 2026
 
-## Introduction
+## [RBNV Video Dec 15/2026](https://www.youtube.com/watch?v=SBWtl9FnN7w)
 
-The meeting covered robot project attribution, MOSFET-based motor control, the ESP32-P4 high-performance computing platform, and a brief question about augmented reality.
+## DPRG Club Business
 
-## Main Discussion Points
+- RoboRama 2027 - there is only about 23 weeks until the event. Are you ready?
 
-### Robot Project Attribution
+- DPRG Dec Monthly Mtg - New Year's power lunch Sunday January 3rd?. Contact Paul B for details.
 
-- Jim F asked whether Mark D had built the robots used during an earlier AI session presented by Paul Bouchier.
-- Paul clarified that **Mark R** built those robots.
+Presenters
 
-### MOSFET Motor Control
+**God's Eye View geospatial visualization software**
 
-- Jim F asked the group about using **N-channel versus P-channel MOSFETs** to drive motors.
-- He requested example schematics and code.
-- Jim later acknowledged the guidance with thanks, although the technical details of the response were not captured in the provided chat.
+- Karim V - demonstrated God's Eye View, an open-source tool for visualizing global satellite, flight, and geospatial data.
+- He integrated a recorded robot navigation log from May into the software to evaluate movement context.
+- He also added 5x and 10x speedup options to the timeline scrubbing feature for debugging robot paths.
 
-### ESP32-P4 Compute Platform
 
-- D Steele introduced the **ESP32-P4** as a high-performance compute platform.
-- D Steele shared a YouTube video related to the platform, providing a resource for further investigation.
-- This topic may be relevant to robotics applications requiring greater embedded processing capability.
 
-### Augmented Reality
+**DJI Robo Master arm attachment and Poppy humanoid robot**
 
-- Ed Mart raised augmented reality as a possible topic or question.
-- No further AR discussion was recorded in the supplied conversation.
+- Kyle W - introduced a custom arm attachment for the DJI Robo Master to teach robotics physics.
+- He developed an interactive web lab demonstrating mecanum wheel mechanics and lateral strafing maneuvers.
+- He also plans to modernize the donated Poppy humanoid robot to increase walker participation in Roboama.
 
-## Conclusions and Insights
 
-- Mark R was identified as the builder of the robots used in the referenced AI session.
-- MOSFET motor control remains an area of practical interest, particularly component selection, circuit design, and example software.
-- The ESP32-P4 was highlighted as a potentially useful high-performance embedded platform for robotics.
-- Augmented reality was mentioned but not developed into a detailed discussion.
 
-## Referenced Links by Contributor
+**ESP32-P4 microcontroller evaluation**
+
+- Ray C - discussed new ESP32-P4 microcontroller features, including its camera interface and dual-core processor.
+- Pat C - noted that library support for the ESP32-P4 remains limited compared to mature camera modules.
+
+
+
+**ESP32-S3 and I2C motor driver integration**
+
+- Pat C - paired an ESP32-S3 microcontroller with an I2C motor driver to reduce robot top clutter.
+- He utilized an AI-generated program for battery sensing, encoder feedback, and motor command processing.
+
+
+
+**N & P Channel Mosets**
+
+- Jim F asked about using N & P Channel Mosets for a motor driver.
+- Pat & Ray mentioned that there are so many prebuilt modules that have all the Safety features built in!
+
+
+
+**Tesla Model Y ambient visualization system**
+
+- Carl O - previewed an upcoming presentation analyzing the Tesla Model Y 7-camera 3D ambient visualization system.
+- He noted that the vehicle visualization system occasionally renders artificial data pixels and environmental artifacts.## Referenced Links by Contributor
+
+
 
 ### D Steele
 
