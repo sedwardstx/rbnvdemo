@@ -1,6 +1,6 @@
 # Robot Builders Night Virtual for December 22nd, 2026
 
-## Introduction
+## [RBNV Video Dec 22/2026](https://www.youtube.com/watch?v=sUZtilf_rqw)
 
 The meeting featured a lighthearted discussion about machine perception and practical detection use cases, including locating objects hidden behind obstacles and the limitations of vehicle sensing systems. Harold Pulcher also shared a robotics learning project focused on balancing robots in the MuJoCo simulator.
 
